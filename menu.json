@@ -1,0 +1,26 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "nombre": "Inicio",
+      "enlace": "#"
+    },
+    {
+      "id": 2,
+      "nombre": "Servicios",
+      "enlace": "#",
+      "subMenu": [
+        {
+          "id": 3,
+          "nombre": "Diseño Web",
+          "enlace": "#"
+        },
+        {
+          "id": 4,
+          "nombre": "Marketing",
+          "enlace": "#"
+        }
+      ]
+    }
+  ]
+}

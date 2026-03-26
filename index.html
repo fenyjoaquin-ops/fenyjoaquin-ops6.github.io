@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Menú Dinámico</title>
+</head>
+<body>
+
+  <h1>Mi Menú</h1>
+
+  <nav id="menu"></nav>
+
+  <script src="script.js"></script>
+
+<nav id="menu"></nav>
+
+<select id="padre">
+  <option value="principal">Menú Principal</option>
+</select>
+
+<h3>Agregar opción</h3>
+<input type="text" id="nombre" placeholder="Nombre">
+<input type="text" id="enlace" placeholder="Enlace">
+<button onclick="agregarOpcion()">Agregar</button>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial;
+  }
+
+  #menu {
+    display: flex;
+    flex-wrap: wrap;
+    background: #333;
+  }
+
+  #menu a {
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    flex: 1;
+    text-align: center;
+  }
+
+  #menu a:hover {
+    background: #555;
+  }
+
+  /* Responsive */
+  @media (max-width: 600px) {
+    #menu {
+      flex-direction: column;
+    }
+  }
+</style>
+
+
+
+
+</body>
+
+
+
+
+
+
+</html>
